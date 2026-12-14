@@ -1,5 +1,6 @@
 const icon = (name, className = "icon") => `<svg class="${className}" aria-hidden="true"><use href="#i-${name}"></use></svg>`;
 const formatPrice = (value) => new Intl.NumberFormat("ru-RU").format(value);
+const assetUrl = (path) => `${import.meta.env.BASE_URL}${path}`;
 
 const services = {
   detailing: [
@@ -10,7 +11,7 @@ const services = {
       price: 250000,
       description: "Прозрачная антигравийная полиуретановая плёнка премиального класса сохраняет заводское лакокрасочное покрытие. Мелкие царапины исчезают под действием тепла, а гидрофобный слой отталкивает воду и грязь.",
       includes: ["Консультация и подбор премиальной PPF", "Тщательная подготовка и очистка кузова", "Точная оклейка по лекалам", "Сушка и проверка всех стыков", "Рекомендации по уходу"],
-      image: "/assets/images/ppf.webp",
+      image: assetUrl("assets/images/ppf.webp"),
     },
     {
       id: "risk-zones",
@@ -19,7 +20,7 @@ const services = {
       price: 90000,
       description: "Рациональное решение для защиты элементов, которые чаще всего сталкиваются со сколами и дорожным абразивом. Подберём оптимальный набор зон под ваши маршруты и условия эксплуатации.",
       includes: ["Осмотр и выбор уязвимых зон", "Подготовка лакокрасочного покрытия", "Раскрой плёнки по лекалам", "Аккуратный монтаж и контроль кромок"],
-      image: "/assets/images/ppf.webp",
+      image: assetUrl("assets/images/ppf.webp"),
     },
     {
       id: "polish-light",
@@ -28,7 +29,7 @@ const services = {
       price: 22000,
       description: "Деликатная восстановительная полировка для новых автомобилей и машин с хорошим состоянием ЛКП. Снимается всего 1–2 мкм лака: покрытие становится визуально чище, ярче и свежее.",
       includes: ["Профессиональная двухфазная мойка", "Очистка кузова от битума и вкраплений", "Подбор пасты под тип лака", "Деликатная полировка", "Финишный контроль при освещении"],
-      image: "/assets/images/care.webp",
+      image: assetUrl("assets/images/care.webp"),
     },
     {
       id: "ceramic",
@@ -37,7 +38,7 @@ const services = {
       price: 13000,
       description: "Защитный состав создаёт стойкий барьер на лакокрасочном покрытии, облегчает последующие мойки и подчёркивает глубину цвета. Работаем с сертифицированными материалами CarPro и Koch Chemie.",
       includes: ["Двухфазная профессиональная мойка", "Удаление битума, смол и металлических вкраплений", "Очистка кузова глиной", "Обезжиривание поверхности", "Нанесение керамического состава"],
-      image: "/assets/images/porsche.webp",
+      image: assetUrl("assets/images/porsche.webp"),
     },
     {
       id: "interior-clean",
@@ -46,7 +47,7 @@ const services = {
       price: 27000,
       description: "Возвращаем интерьеру свежий и ухоженный вид с помощью профессиональной немецкой химии Koch Chemie. Деликатно работаем с текстилем, кожей и комбинированными материалами.",
       includes: ["Сухая уборка и выдув труднодоступных зон", "Химчистка сидений, ковролина и ковриков", "Очистка потолка, дверных карт и пластика", "Обработка ремней безопасности", "Дезинфекция и нейтрализация запахов", "Защитные составы по необходимости"],
-      image: "/assets/images/interior-4.webp",
+      image: assetUrl("assets/images/interior-4.webp"),
     },
     {
       id: "vinyl-full",
@@ -55,7 +56,7 @@ const services = {
       price: 260000,
       description: "Полностью меняем образ автомобиля и одновременно защищаем заводское ЛКП. Матовые, глянцевые, сатиновые и специальные эффекты — оттенок можно подобрать в студии.",
       includes: ["Подбор цвета и фактуры в студии", "Подготовка и очистка кузова", "Оклейка кузова и внутренних стоек", "Контроль стыков и финишная сушка"],
-      image: "/assets/images/ferrari.webp",
+      image: assetUrl("assets/images/ferrari.webp"),
     },
     {
       id: "polish-abrasive",
@@ -64,7 +65,7 @@ const services = {
       price: 25000,
       description: "Основной этап восстановления ЛКП. Технологию и абразивность паст подбираем по типу лака и степени повреждений — от лёгкого освежения до работы с выраженными дефектами.",
       includes: ["Двухфазная мойка и химическая деконтаминация", "Обработка кузова очищающей глиной", "Снятие старых покрытий", "Полировка с подбором пасты под тип лака", "Подготовка к финишной защите"],
-      image: "/assets/images/bentley.webp",
+      image: assetUrl("assets/images/bentley.webp"),
     },
     {
       id: "polish-detail",
@@ -73,7 +74,7 @@ const services = {
       price: 36000,
       description: "Многоэтапная работа с лакокрасочным покрытием для владельцев, которым важен максимальный визуальный результат. Устраняем дефекты и доводим каждый элемент до безупречного блеска.",
       includes: ["Диагностика состояния и толщины ЛКП", "Глубокая очистка и подготовка кузова", "Многоэтапная полировка", "Финишная инспекция каждого элемента", "Рекомендации по дальнейшей защите"],
-      image: "/assets/images/porsche.webp",
+      image: assetUrl("assets/images/porsche.webp"),
     },
     {
       id: "glass-armor",
@@ -82,7 +83,7 @@ const services = {
       price: 30000,
       description: "Подберём бронированную плёнку и аккуратно выполним монтаж в чистой специализированной зоне. Перед началом работ проверим состояние стёкол и согласуем все детали.",
       includes: ["Осмотр стёкол и консультация", "Подбор сертифицированной плёнки", "Подготовка поверхности", "Монтаж и контроль качества"],
-      image: "/assets/images/care.webp",
+      image: assetUrl("assets/images/care.webp"),
     },
     {
       id: "interior-wrap",
@@ -91,7 +92,7 @@ const services = {
       price: 5000,
       description: "Защищаем элементы салона от потёртостей и мелких повреждений или обновляем их внешний вид. Работаем деликатно, с вниманием к стыкам и посадке плёнки.",
       includes: ["Выбор элементов и материала", "Деликатная подготовка поверхности", "Точный раскрой и монтаж", "Проверка кромок и стыков"],
-      image: "/assets/images/interior-3.webp",
+      image: assetUrl("assets/images/interior-3.webp"),
     },
     {
       id: "antichrome",
@@ -100,7 +101,7 @@ const services = {
       price: 6000,
       description: "Обновляем хромированные элементы кузова с помощью плёнки, сохраняя аккуратную геометрию и цельный внешний вид автомобиля. Оттенок и фактуру подберём на консультации.",
       includes: ["Осмотр и выбор элементов", "Подбор плёнки и фактуры", "Подготовка деталей", "Аккуратная оклейка и контроль кромок"],
-      image: "/assets/images/audi.webp",
+      image: assetUrl("assets/images/audi.webp"),
     },
     {
       id: "retrofit",
@@ -110,7 +111,7 @@ const services = {
       custom: true,
       description: "Обсудим задачи, предложим совместимые решения и рассчитаем стоимость дооснащения именно вашего автомобиля. Все работы согласуем до начала установки.",
       includes: ["Консультация по задачам автомобиля", "Подбор совместимого оборудования", "Персональная смета", "Профессиональная установка и проверка"],
-      image: "/assets/images/interior-3.webp",
+      image: assetUrl("assets/images/interior-3.webp"),
     },
   ],
   wash: [
@@ -121,7 +122,7 @@ const services = {
       price: 1250,
       description: "Базовая бережная программа для регулярного ухода. Удаляем дорожную пыль и загрязнения профессиональными составами, безопасными для лака и защитных покрытий.",
       includes: ["Предварительное удаление загрязнений", "Бесконтактная очистка", "Ручная мойка pH-нейтральным шампунем", "Тщательная сушка кузова"],
-      image: "/assets/images/wash-mercedes.webp",
+      image: assetUrl("assets/images/wash-mercedes.webp"),
     },
     {
       id: "wash-ceramic-3",
@@ -130,7 +131,7 @@ const services = {
       price: 1650,
       description: "Мойка с керамическими шампунями не только очищает кузов, но и придаёт ему сияние. После процедуры вода легко скатывается с поверхности.",
       includes: ["Предварительная очистка кузова", "Ручная мойка керамическим шампунем", "Гидрофобная консервация", "Сушка и контроль качества"],
-      image: "/assets/images/wash-audi.webp",
+      image: assetUrl("assets/images/wash-audi.webp"),
     },
     {
       id: "wash-premium-4",
@@ -139,7 +140,7 @@ const services = {
       price: 2900,
       description: "Многоэтапная программа с химическим обезжириванием и нанесением керамовоска. Защищает от УФ-лучей, придаёт ЛКП насыщенный блеск и сильный водоотталкивающий эффект.",
       includes: ["Бесконтактное удаление крупных загрязнений", "Ручная мойка крупнопористыми губками", "Химическое обезжиривание пор лака", "Консервация керамовоском"],
-      image: "/assets/images/studio-dark.webp",
+      image: assetUrl("assets/images/studio-dark.webp"),
     },
     {
       id: "wash-euro-complex",
@@ -148,7 +149,7 @@ const services = {
       price: 2100,
       description: "Расширенный уход для автомобиля целиком. После процедуры кузов чистый со всех сторон, а в салоне — свежесть и аккуратность.",
       includes: ["Тщательная мойка кузова", "Очистка стёкол, дисков и дверных проёмов", "Пылесос салона", "Влажная протирка интерьера"],
-      image: "/assets/images/wash-audi.webp",
+      image: assetUrl("assets/images/wash-audi.webp"),
     },
     {
       id: "wash-ceramic-complex",
@@ -157,7 +158,7 @@ const services = {
       price: 2600,
       description: "Специальные составы с керамическими частицами создают стойкий барьер, усиливают гидрофобный эффект и продлевают ощущение свежести после мойки.",
       includes: ["Полная мойка кузова", "Очистка стёкол, дисков и проёмов", "Керамическая консервация", "Пылесос и влажная уборка салона"],
-      image: "/assets/images/wash-mercedes.webp",
+      image: assetUrl("assets/images/wash-mercedes.webp"),
     },
     {
       id: "wash-premium-complex",
@@ -166,7 +167,7 @@ const services = {
       price: 3800,
       description: "Максимальный комплекс ухода за кузовом и интерьером: глубокая четырёхфазная мойка, керамовоск и детальная уборка салона в одной программе.",
       includes: ["Все этапы 4-фазной премиум-мойки", "Консервация керамовоском", "Детальная уборка салона", "Безупречная очистка стёкол"],
-      image: "/assets/images/studio-dark.webp",
+      image: assetUrl("assets/images/studio-dark.webp"),
     },
   ],
   tires: [
@@ -177,7 +178,7 @@ const services = {
       price: 4500,
       description: "Примем ваш комплект на сезонное хранение в специально оборудованном помещении. Шины будут ждать следующего сезона в правильных условиях.",
       includes: ["Приём и маркировка комплекта", "Хранение в климат-контролируемой зоне", "Бережное обращение с шинами", "Выдача к новому сезону"],
-      image: "/assets/images/tire-service.webp",
+      image: assetUrl("assets/images/tire-service.webp"),
     },
     {
       id: "storage-rims",
@@ -186,7 +187,7 @@ const services = {
       price: 5500,
       description: "Сохраним колёса в сборе до следующего сезона в климат-контролируемых условиях. Перед хранением мастера могут проверить состояние шин и дисков.",
       includes: ["Приём колёс в сборе", "Маркировка комплекта", "Климат-контролируемое хранение", "Подготовка к выдаче"],
-      image: "/assets/images/tire-service.webp",
+      image: assetUrl("assets/images/tire-service.webp"),
     },
     {
       id: "tire-and-storage",
@@ -196,7 +197,7 @@ const services = {
       custom: true,
       description: "Профессионально переобуем автомобиль и разместим второй комплект на хранение. Стоимость пакета зависит от параметров колёс — администратор рассчитает её по телефону.",
       includes: ["Демонтаж и монтаж шин", "Точная балансировка", "Проверка давления", "Диагностика состояния дисков", "Сезонное хранение комплекта"],
-      image: "/assets/images/tire-service.webp",
+      image: assetUrl("assets/images/tire-service.webp"),
     },
     {
       id: "season-package",
@@ -206,7 +207,7 @@ const services = {
       custom: true,
       description: "Подготовим автомобиль и колёса к новому сезону. В пакет можно включить сезонную реставрацию дисков, пока автомобиль ездит на другом комплекте.",
       includes: ["Консультация и осмотр колёс", "Сезонный шиномонтаж", "Реставрация дисков на время хранения", "Проверка давления и балансировки"],
-      image: "/assets/images/tire-service.webp",
+      image: assetUrl("assets/images/tire-service.webp"),
     },
   ],
 };
@@ -227,7 +228,7 @@ const categoryContent = {
     title: "Защита и восстановление без компромиссов.",
     description: "Плёнки, полировка, керамика и химчистка — с бесплатным осмотром перед началом работ.",
     price: "Полная оклейка PPF · от 250 000 ₽",
-    image: "/assets/images/care.webp",
+    image: assetUrl("assets/images/care.webp"),
     alt: "Мастер D4S выполняет детейлинг автомобиля",
     label: "Записаться на детейлинг",
   },
@@ -236,7 +237,7 @@ const categoryContent = {
     title: "Чистота, которую чувствуешь. Блеск, который остаётся.",
     description: "Бережные программы по технологиям Koch Chemie — безопасно для ЛКП и керамического покрытия.",
     price: "2-фазная евромойка · от 1 250 ₽",
-    image: "/assets/images/wash-mercedes.webp",
+    image: assetUrl("assets/images/wash-mercedes.webp"),
     alt: "Mercedes-AMG на премиальной мойке D4S",
     label: "Записаться на мойку",
   },
@@ -245,28 +246,28 @@ const categoryContent = {
     title: "Готовы к сезону. Без очередей и лишних хлопот.",
     description: "Профессиональный монтаж, балансировка и хранение шин в климат-контролируемых условиях.",
     price: "Хранение шин · от 4 500 ₽",
-    image: "/assets/images/tire-service.webp",
+    image: assetUrl("assets/images/tire-service.webp"),
     alt: "Профессиональный шиномонтаж в D4S",
     label: "Записаться на шиномонтаж",
   },
 };
 
 const works = [
-  { image: "/assets/images/ppf.webp", category: "body", tag: "Оклейка PPF", title: "BMW · защита полиуретановой плёнкой", position: "center" },
-  { image: "/assets/images/bentley.webp", category: "body", tag: "Детейлинг кузова", title: "Bentley · зеркальный блеск", position: "center" },
-  { image: "/assets/images/porsche.webp", category: "body", tag: "Уход за кузовом", title: "Porsche Macan в центре D4S", position: "center" },
-  { image: "/assets/images/ferrari.webp", category: "body", tag: "Детейлинг", title: "Ferrari · внимание к каждой детали", position: "center" },
-  { image: "/assets/images/range-rover.webp", category: "body", tag: "Защита и уход", title: "Range Rover в студии D4S", position: "center" },
-  { image: "/assets/images/audi.webp", category: "body", tag: "Премиальный уход", title: "Audi после работы мастеров", position: "center" },
-  { image: "/assets/images/wash-mercedes.webp", category: "body", tag: "Премиальная мойка", title: "Mercedes-AMG · бережная очистка", position: "center" },
-  { image: "/assets/images/interior-3.webp", category: "interior", tag: "Оклейка салона", title: "Защита элементов центральной консоли", position: "center" },
-  { image: "/assets/images/interior-4.webp", category: "interior", tag: "Химчистка салона", title: "Глубокая очистка труднодоступных зон", position: "center" },
-  { image: "/assets/images/leather.webp", category: "interior", tag: "Уход за кожей", title: "Нанесение защитного состава на кожу", position: "center" },
-  { image: "/assets/images/studio-dark.webp", category: "studio", tag: "Центры D4S", title: "Рабочая зона премиальной мойки", position: "center" },
-  { image: "/assets/images/studio-white.webp", category: "studio", tag: "Детейлинг-центр", title: "Светлая специализированная зона D4S", position: "center" },
-  { image: "/assets/images/porsche-duo.webp", category: "studio", tag: "Наши клиенты", title: "Porsche 911 у центра D4S", position: "center" },
-  { image: "/assets/images/bmw-fleet.webp", category: "studio", tag: "Наши клиенты", title: "BMW у детейлинг-центра D4S", position: "center" },
-  { image: "/assets/images/lounge.webp", category: "studio", tag: "Зона ожидания", title: "Кофе и комфорт, пока мы работаем", position: "center" },
+  { image: assetUrl("assets/images/ppf.webp"), category: "body", tag: "Оклейка PPF", title: "BMW · защита полиуретановой плёнкой", position: "center" },
+  { image: assetUrl("assets/images/bentley.webp"), category: "body", tag: "Детейлинг кузова", title: "Bentley · зеркальный блеск", position: "center" },
+  { image: assetUrl("assets/images/porsche.webp"), category: "body", tag: "Уход за кузовом", title: "Porsche Macan в центре D4S", position: "center" },
+  { image: assetUrl("assets/images/ferrari.webp"), category: "body", tag: "Детейлинг", title: "Ferrari · внимание к каждой детали", position: "center" },
+  { image: assetUrl("assets/images/range-rover.webp"), category: "body", tag: "Защита и уход", title: "Range Rover в студии D4S", position: "center" },
+  { image: assetUrl("assets/images/audi.webp"), category: "body", tag: "Премиальный уход", title: "Audi после работы мастеров", position: "center" },
+  { image: assetUrl("assets/images/wash-mercedes.webp"), category: "body", tag: "Премиальная мойка", title: "Mercedes-AMG · бережная очистка", position: "center" },
+  { image: assetUrl("assets/images/interior-3.webp"), category: "interior", tag: "Оклейка салона", title: "Защита элементов центральной консоли", position: "center" },
+  { image: assetUrl("assets/images/interior-4.webp"), category: "interior", tag: "Химчистка салона", title: "Глубокая очистка труднодоступных зон", position: "center" },
+  { image: assetUrl("assets/images/leather.webp"), category: "interior", tag: "Уход за кожей", title: "Нанесение защитного состава на кожу", position: "center" },
+  { image: assetUrl("assets/images/studio-dark.webp"), category: "studio", tag: "Центры D4S", title: "Рабочая зона премиальной мойки", position: "center" },
+  { image: assetUrl("assets/images/studio-white.webp"), category: "studio", tag: "Детейлинг-центр", title: "Светлая специализированная зона D4S", position: "center" },
+  { image: assetUrl("assets/images/porsche-duo.webp"), category: "studio", tag: "Наши клиенты", title: "Porsche 911 у центра D4S", position: "center" },
+  { image: assetUrl("assets/images/bmw-fleet.webp"), category: "studio", tag: "Наши клиенты", title: "BMW у детейлинг-центра D4S", position: "center" },
+  { image: assetUrl("assets/images/lounge.webp"), category: "studio", tag: "Зона ожидания", title: "Кофе и комфорт, пока мы работаем", position: "center" },
 ];
 
 const reviews = [
@@ -945,7 +946,7 @@ function selectBranch(id) {
     card.setAttribute("aria-pressed", String(active));
   });
   if (branchMapImage.dataset.branch !== id) {
-    branchMapImage.src = `/assets/images/map-${branch.id}.webp`;
+    branchMapImage.src = assetUrl(`assets/images/map-${branch.id}.webp`);
     branchMapImage.alt = `Карта района: ${branch.address}`;
     branchMapImage.dataset.branch = id;
     branchMapLink.href = mapUrl(branch);
